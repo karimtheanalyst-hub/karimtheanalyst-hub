@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="460" viewBox="0 0 1120 460" role="img" aria-label="Technology and Capability Network Map connecting Finance, Artificial Intelligence, and Data tools">
+  <defs>
+    <radialGradient id="radarBg" cx="28%" cy="52%" r="58%">
+      <stop offset="0%" stop-color="#152024"/>
+      <stop offset="60%" stop-color="#0D1214"/>
+      <stop offset="100%" stop-color="#070A0B"/>
+    </radialGradient>
+    <pattern id="netGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#263236" stroke-width="0.55" stroke-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- Frame -->
+  <rect width="1120" height="460" rx="4" fill="url(#radarBg)" stroke="#263236" stroke-width="1.2"/>
+  <rect width="1120" height="460" rx="4" fill="url(#netGrid)"/>
+
+  <!-- Corner Brackets -->
+  <g stroke="#79C9D3" stroke-width="1.5" fill="none" stroke-opacity="0.65">
+    <path d="M 14 30 L 14 14 L 30 14"/>
+    <path d="M 1090 14 L 1106 14 L 1106 30"/>
+    <path d="M 14 430 L 14 446 L 30 446"/>
+    <path d="M 1090 446 L 1106 446 L 1106 430"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1064" height="34" rx="2" fill="#151D20" stroke="#263236" stroke-width="1"/>
+  <circle cx="46" cy="39" r="3.8" fill="#78E08F"/>
+  <text x="62" y="43" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.5" fill="#F0F2EF">TECHNOLOGY NETWORK // INTERCONNECTED CAPABILITY RADAR</text>
+  <text x="1076" y="43" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.2" fill="#A5B0AE">STATIC VECTOR MAP · TEXT MIRRORED IN README</text>
+
+  <!-- LEFT HALF: RADAR / CAPABILITY NETWORK (Center at 300, 255) -->
+  <!-- Concentric Rings -->
+  <circle cx="300" cy="255" r="176" fill="none" stroke="#263236" stroke-width="1" stroke-dasharray="4 6"/>
+  <circle cx="300" cy="255" r="126" fill="none" stroke="#263236" stroke-width="1"/>
+  <circle cx="300" cy="255" r="74" fill="none" stroke="#263236" stroke-width="1" stroke-dasharray="2 4"/>
+
+  <!-- Crosshairs & Sector Spokes -->
+  <line x1="108" y1="255" x2="492" y2="255" stroke="#263236" stroke-width="0.9" stroke-opacity="0.7"/>
+  <line x1="300" y1="70" x2="300" y2="440" stroke="#263236" stroke-width="0.9" stroke-opacity="0.7"/>
+  <line x1="175" y1="130" x2="425" y2="380" stroke="#263236" stroke-width="0.7" stroke-opacity="0.5"/>
+  <line x1="425" y1="130" x2="175" y2="380" stroke="#263236" stroke-width="0.7" stroke-opacity="0.5"/>
+
+  <!-- Connection Traces from Core to 3 Discipline Hubs -->
+  <line x1="300" y1="255" x2="188" y2="146" stroke="#79C9D3" stroke-width="1.6" stroke-opacity="0.7"/>
+  <line x1="300" y1="255" x2="434" y2="176" stroke="#78E08F" stroke-width="1.6" stroke-opacity="0.7"/>
+  <line x1="300" y1="255" x2="294" y2="394" stroke="#D2A879" stroke-width="1.6" stroke-opacity="0.7"/>
+
+  <!-- Satellite Connections -->
+  <g stroke-width="1" stroke-opacity="0.55">
+    <!-- Finance satellites -->
+    <line x1="188" y1="146" x2="112" y2="116" stroke="#79C9D3"/>
+    <line x1="188" y1="146" x2="110" y2="182" stroke="#79C9D3"/>
+    <line x1="188" y1="146" x2="246" y2="96" stroke="#79C9D3"/>
+    <!-- AI satellites -->
+    <line x1="434" y1="176" x2="496" y2="124" stroke="#78E08F"/>
+    <line x1="434" y1="176" x2="508" y2="196" stroke="#78E08F"/>
+    <line x1="434" y1="176" x2="466" y2="254" stroke="#78E08F"/>
+    <!-- Data satellites -->
+    <line x1="294" y1="394" x2="172" y2="372" stroke="#D2A879"/>
+    <line x1="294" y1="394" x2="226" y2="424" stroke="#D2A879"/>
+    <line x1="294" y1="394" x2="392" y2="412" stroke="#D2A879"/>
+    <line x1="294" y1="394" x2="438" y2="352" stroke="#D2A879"/>
+  </g>
+
+  <!-- Central Core Node -->
+  <circle cx="300" cy="255" r="42" fill="#101619" stroke="#F0F2EF" stroke-width="1.5"/>
+  <circle cx="300" cy="255" r="36" fill="#151D20" stroke="#79C9D3" stroke-width="0.9" stroke-opacity="0.7"/>
+  <text x="300" y="249" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#F0F2EF">ANALYST</text>
+  <text x="300" y="265" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1" fill="#78E08F">CORE</text>
+
+  <!-- Discipline Hub 1: FINANCE -->
+  <rect x="142" y="132" width="92" height="28" rx="3" fill="#101619" stroke="#79C9D3" stroke-width="1.4"/>
+  <text x="188" y="150" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#79C9D3">FINANCE</text>
+
+  <circle cx="112" cy="116" r="4" fill="#79C9D3"/>
+  <text x="104" y="108" text-anchor="end" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">FP&amp;A</text>
+
+  <circle cx="110" cy="182" r="4" fill="#79C9D3"/>
+  <text x="102" y="186" text-anchor="end" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">Modelling</text>
+
+  <circle cx="246" cy="96" r="4" fill="#79C9D3"/>
+  <text x="254" y="99" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">Budgeting</text>
+
+  <!-- Discipline Hub 2: AI -->
+  <rect x="394" y="162" width="80" height="28" rx="3" fill="#101619" stroke="#78E08F" stroke-width="1.4"/>
+  <text x="434" y="180" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#78E08F">AI</text>
+
+  <circle cx="496" cy="124" r="4" fill="#78E08F"/>
+  <text x="496" y="114" text-anchor="middle" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">GenAI</text>
+
+  <circle cx="508" cy="196" r="4" fill="#78E08F"/>
+  <text x="516" y="200" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">Agents</text>
+
+  <circle cx="466" cy="254" r="4" fill="#78E08F"/>
+  <text x="475" y="258" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">Automation</text>
+
+  <!-- Discipline Hub 3: DATA & TECH -->
+  <rect x="242" y="380" width="104" height="28" rx="3" fill="#101619" stroke="#D2A879" stroke-width="1.4"/>
+  <text x="294" y="398" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#D2A879">DATA &amp; TECH</text>
+
+  <circle cx="172" cy="372" r="4" fill="#D2A879"/>
+  <text x="164" y="376" text-anchor="end" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">Excel</text>
+
+  <circle cx="226" cy="424" r="4" fill="#D2A879"/>
+  <text x="218" y="428" text-anchor="end" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">Power BI</text>
+
+  <circle cx="392" cy="412" r="4" fill="#D2A879"/>
+  <text x="401" y="416" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">Python / SQL</text>
+
+  <circle cx="438" cy="352" r="4" fill="#D2A879"/>
+  <text x="447" y="356" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="10.5" fill="#F0F2EF">APIs / Git</text>
+
+  <!-- RIGHT HALF: SYSTEM ARCHITECTURE & STACK BREAKDOWN -->
+  <rect x="592" y="76" width="500" height="358" rx="3" fill="#101619" fill-opacity="0.92" stroke="#263236" stroke-width="1"/>
+  <text x="614" y="106" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#79C9D3">SYSTEM TOPOLOGY // CAPABILITY MATRIX</text>
+  <line x1="614" y1="118" x2="1070" y2="118" stroke="#263236" stroke-width="1"/>
+
+  <!-- Domain 1 -->
+  <rect x="614" y="132" width="456" height="72" rx="2" fill="#151D20" stroke="#263236" stroke-width="0.9"/>
+  <rect x="614" y="132" width="4" height="72" fill="#79C9D3"/>
+  <text x="630" y="153" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#79C9D3">01 // FINANCE &amp; ACCOUNTING FOUNDATIONS</text>
+  <text x="630" y="173" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="12" fill="#F0F2EF">Financial Analysis · Financial Modelling · Budgeting &amp; Forecasting</text>
+  <text x="630" y="191" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="11.5" fill="#A5B0AE">FP&amp;A · Cost Control · Working Capital · Cash-Flow &amp; Treasury</text>
+
+  <!-- Domain 2 -->
+  <rect x="614" y="216" width="456" height="72" rx="2" fill="#151D20" stroke="#263236" stroke-width="0.9"/>
+  <rect x="614" y="216" width="4" height="72" fill="#78E08F"/>
+  <text x="630" y="237" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#78E08F">02 // ARTIFICIAL INTELLIGENCE WORKFLOWS</text>
+  <text x="630" y="257" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="12" fill="#F0F2EF">Generative AI · AI Agents &amp; Agentic Workflows · Prompt Engineering</text>
+  <text x="630" y="275" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="11.5" fill="#A5B0AE">AI-Assisted Development · Local AI Experiments · Business Automation</text>
+
+  <!-- Domain 3 -->
+  <rect x="614" y="300" width="456" height="72" rx="2" fill="#151D20" stroke="#263236" stroke-width="0.9"/>
+  <rect x="614" y="300" width="4" height="72" fill="#D2A879"/>
+  <text x="630" y="321" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#D2A879">03 // DATA, ANALYTICS &amp; ENGINEERING TOOLS</text>
+  <text x="630" y="341" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="12" fill="#F0F2EF">Excel · Power BI · Python · SQL · Data Visualisation</text>
+  <text x="630" y="359" font-family="Noto Sans, Liberation Sans, system-ui, sans-serif" font-size="11.5" fill="#A5B0AE">APIs · Git &amp; GitHub · Reproducible Analysis</text>
+
+  <!-- Workflow Pipeline Footer -->
+  <rect x="614" y="384" width="456" height="34" rx="2" fill="#0B0F11" stroke="#263236" stroke-width="0.9"/>
+  <text x="842" y="405" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.4" fill="#A5B0AE">BUSINESS PROBLEM → FINANCIAL LOGIC → DATA / AI → DECISION SUPPORT</text>
+</svg>
